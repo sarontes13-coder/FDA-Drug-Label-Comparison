@@ -1,0 +1,151 @@
+Section,Change Type,Detected Text
+1.4 Treatment of Bone Loss in Men Receiving Androgen Deprivation Therapy for Prostate Cancer,Removed,Prolia is indicated as a treatment to increase bone mass in men at high risk for fracture receiving androgen deprivation therapy for nonmetastatic prostate cancer.
+1.4 Treatment of Bone Loss in Men Receiving Androgen Deprivation Therapy for Prostate Cancer,Added,Prolia is indicated as a treatment to increase bone mass in men at high risk for fracture receiving androgen deprivation therapy (ADT) for nonmetastatic prostate cancer.
+10 OVERDOSAGE,Removed,There is no experience with overdosage with Prolia.
+11 DESCRIPTION,Removed,Prolia (denosumab) is a human IgG2 monoclonal antibody with affinity and specificity for human RANKL (receptor activator of nuclear factor kappa-B ligand).
+11 DESCRIPTION,Added,Denosumab is a human IgG2 monoclonal antibody with affinity and specificity for human RANKL (receptor activator of nuclear factor kappa-B ligand).
+11 DESCRIPTION,Removed,"Prolia is a sterile, preservative-free, clear, colorless to pale yellow solution."
+11 DESCRIPTION,Removed,"Each 1 mL single-dose prefilled syringe of Prolia contains 60 mg denosumab (60 mg/mL solution), 4.7% sorbitol, 17 mM acetate, 0.01% polysorbate 20, Water for Injection (USP), and sodium hydroxide to a pH of 5.2."
+11 DESCRIPTION,Added,"Prolia (denosumab) injection is a sterile, preservative-free, clear, colorless to pale yellow solution for subcutaneous use."
+11 DESCRIPTION,Added,"Each single-dose prefilled syringe contains 1 mL solution of 60 mg denosumab, glacial acetic acid (1 mg), polysorbate 20 (0.1 mg), sorbitol (47 mg), Water for Injection (USP), and sodium hydroxide to adjust the pH to 5.2."
+12.2 Pharmacodynamics,Removed,"Consistent with the physiological coupling of bone formation and resorption in skeletal remodeling, subsequent reductions in bone formation markers (i.e."
+12.2 Pharmacodynamics,Removed,osteocalcin and procollagen type 1 N-terminal peptide [P1NP]) were observed starting 1 month after the first dose of Prolia.
+12.2 Pharmacodynamics,Added,"Consistent with the physiological coupling of bone formation and resorption in skeletal remodeling, subsequent reductions in bone formation markers (i.e., osteocalcin and procollagen type 1 N-terminal peptide [P1NP]) were observed starting 1 month after the first dose of Prolia."
+12.3 Pharmacokinetics,Removed,"In a study conducted in healthy male and female volunteers (n = 73, age range: 18 to 64 years) following a single subcutaneously administered Prolia dose of 60 mg after fasting (at least for 12 hours), the mean maximum denosumab concentration (Cmax) was 6.75 mcg/mL (standard deviation [SD] = 1.89 mcg/mL)."
+12.3 Pharmacokinetics,Removed,The median time to maximum denosumab concentration (Tmax) was 10 days (range: 3 to 21 days).
+12.3 Pharmacokinetics,Removed,"After Cmax, serum denosumab concentrations declined over a period of 4 to 5 months with a mean half-life of 25.4 days (SD = 8.5 days;"
+12.3 Pharmacokinetics,Removed,n = 46).
+12.3 Pharmacokinetics,Removed,The mean area-under-the-concentration-time curve up to 16 weeks (AUC0-16 weeks) of denosumab was 316 mcg∙day/mL (SD = 101 mcg∙day/mL).
+12.3 Pharmacokinetics,Removed,No accumulation or change in denosumab pharmacokinetics with time was observed upon multiple dosing of 60 mg subcutaneously administered once every 6 months.
+12.3 Pharmacokinetics,Removed,Prolia pharmacokinetics were not affected by the formation of binding antibodies.
+12.3 Pharmacokinetics,Removed,A population pharmacokinetic analysis was performed to evaluate the effects of demographic characteristics.
+12.3 Pharmacokinetics,Removed,"This analysis showed no notable differences in pharmacokinetics with age (in postmenopausal women), race, or body weight (36 to 140 kg)."
+12.3 Pharmacokinetics,Added,"In a study conducted in healthy male and female volunteers (n = 73, age range: 18 to 64 years) following a single subcutaneously administered Prolia dose of 60 mg, the mean area-under-the-concentration-time curve up to 16 weeks (AUC0-16 weeks) of denosumab was 316 mcg∙day/mL (SD = 101 mcg∙day/mL)."
+12.3 Pharmacokinetics,Added,The mean maximum denosumab concentration (Cmax) was 6.75 mcg/mL (SD = 1.89 mcg/mL).
+12.3 Pharmacokinetics,Added,No accumulation or change in denosumab pharmacokinetics with time is observed with multiple dosing of 60 mg subcutaneously administered once every 6 months.
+12.6 Immunogenicity,Added,The observed incidence of anti-drug antibodies is highly dependent on the sensitivity and specificity of the assay.
+12.6 Immunogenicity,Added,"Differences in assay methods preclude meaningful comparisons of the incidence of anti-drug antibodies in the studies described below with the incidence of anti-drug antibodies in other studies, including those of Prolia or denosumab products."
+12.6 Immunogenicity,Added,"Using an electrochemiluminescent bridging immunoassay, less than 1% (55 out of 8113) of patients treated with Prolia for up to 5 years tested positive for binding antibodies (including pre-existing, transient, and developing antibodies)."
+12.6 Immunogenicity,Added,"None of the patients tested positive for neutralizing antibodies, as was assessed using a chemiluminescent cell-based in vitro biological assay."
+12.6 Immunogenicity,Added,"There was no identified clinically significant effect of anti-drug antibodies on pharmacokinetics, pharmacodynamics, safety, or effectiveness of denosumab."
+16 HOW SUPPLIED/STORAGE AND HANDLING,Removed,Prolia is supplied in a single-dose prefilled syringe with a safety guard.
+16 HOW SUPPLIED/STORAGE AND HANDLING,Removed,The prefilled syringe is not made with natural rubber latex.
+16 HOW SUPPLIED/STORAGE AND HANDLING,Removed,60 mg/1 mL in a single-dose prefilled syringe 1 per carton NDC 55513-710-01
+2.1 Information Essential to Safe Dosing or Administration,Removed,Pregnancy must be ruled out prior to administration of Prolia.
+2.1 Information Essential to Safe Dosing or Administration,Removed,Perform pregnancy testing in all females of reproductive potential prior to administration of Prolia.
+2.1 Information Essential to Safe Dosing or Administration,Removed,"Based on findings in animals, Prolia can cause fetal harm when administered to pregnant women [see Use in Specific Populations (8.1, 8.3)]."
+2.1 Pregnancy Testing Prior to Initiation of Prolia,Added,Pregnancy must be ruled out prior to administration of Prolia.
+2.1 Pregnancy Testing Prior to Initiation of Prolia,Added,Perform pregnancy testing in all females of reproductive potential prior to administration of Prolia.
+2.1 Pregnancy Testing Prior to Initiation of Prolia,Added,"Based on findings in animals, Prolia can cause fetal harm when administered to pregnant women [see Use in Specific Populations (8.1, 8.3)]."
+2.2 Laboratory Testing in Patients with Advanced Chronic Kidney Disease Prior to Initiation of Prolia,Added,"In patients with advanced chronic kidney disease [i.e., estimated glomerular filtration rate (eGFR) < 30 mL/min/1.73 m2], including dialysis-dependent patients, evaluate for the presence of chronic kidney disease-mineral and bone disorder (CKD-MBD) with intact parathyroid hormone (iPTH), serum calcium, 25(OH) vitamin D, and 1,25 (OH)2 vitamin D prior to decisions regarding Prolia treatment."
+2.2 Laboratory Testing in Patients with Advanced Chronic Kidney Disease Prior to Initiation of Prolia,Added,Consider also assessing bone turnover status (serum markers of bone turnover or bone biopsy) to evaluate the underlying bone disease that may be present [see Warnings and Precautions (5.1)].
+2.3 Preparation and Administration,Removed,Visually inspect Prolia for particulate matter and discoloration prior to administration whenever solution and container permit.
+2.3 Preparation and Administration,Removed,"Prolia is a clear, colorless to pale yellow solution that may contain trace amounts of translucent to white proteinaceous particles."
+2.3 Preparation and Administration,Removed,Do not use if the solution is discolored or cloudy or if the solution contains many particles or foreign particulate matter.
+2.3 Preparation and Administration,Removed,"Prior to administration, Prolia may be removed from the refrigerator and brought to room temperature (up to 25°C/77°F) by standing in the original container."
+2.3 Preparation and Administration,Removed,This generally takes 15 to 30 minutes.
+2.3 Preparation and Administration,Removed,Do not warm Prolia in any other way [see How Supplied/Storage and Handling (16)].
+2.3 Recommended Dosage,Added,Prolia should be administered by a healthcare provider.
+2.3 Recommended Dosage,Added,The recommended dose of Prolia is 60 mg administered as a single subcutaneous injection once every 6 months.
+2.3 Recommended Dosage,Added,"Administer Prolia via subcutaneous injection in the upper arm, the upper thigh, or the abdomen."
+2.3 Recommended Dosage,Added,All patients should receive calcium 1000 mg daily and at least 400 IU vitamin D daily [see Warnings and Precautions (5.1)].
+2.3 Recommended Dosage,Added,"If a dose of Prolia is missed, administer the injection as soon as the patient is available."
+2.3 Recommended Dosage,Added,"Thereafter, schedule injections every 6 months from the date of the last injection."
+2.4 Preparation and Administration,Added,Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration whenever solution and container permit.
+2.4 Preparation and Administration,Added,"Prolia is a clear, colorless to pale yellow solution that may contain trace amounts of translucent to white proteinaceous particles."
+2.4 Preparation and Administration,Added,Do not use if the solution is discolored or cloudy or if the solution contains many particles or foreign particulate matter.
+2.4 Preparation and Administration,Added,"Prior to administration, Prolia may be removed from the refrigerator and brought to room temperature up to 25°C (77°F) by standing in the original container."
+2.4 Preparation and Administration,Added,This generally takes 15 to 30 minutes.
+2.4 Preparation and Administration,Added,Do not warm Prolia in any other way [see How Supplied/Storage and Handling (16)].
+3 DOSAGE FORMS AND STRENGTHS,Removed,Injection: 1 mL of a 60 mg/mL denosumab solution in a single-dose prefilled syringe.
+3 DOSAGE FORMS AND STRENGTHS,Added,"Injection: 60 mg/mL clear, colorless to pale yellow solution in a single-dose prefilled syringe."
+4 CONTRAINDICATIONS,Removed,Prolia is contraindicated in: Hypocalcemia: Pre-existing hypocalcemia must be corrected prior to initiating therapy with Prolia [see Warnings and Precautions (5.3)].
+4 CONTRAINDICATIONS,Removed,Pregnancy: Prolia may cause fetal harm when administered to a pregnant woman.
+4 CONTRAINDICATIONS,Added,Prolia is contraindicated in: Patients with hypocalcemia: Pre-existing hypocalcemia must be corrected prior to initiating therapy with Prolia [see Warnings and Precautions (5.1)].
+4 CONTRAINDICATIONS,Added,Pregnant women: Prolia may cause fetal harm when administered to a pregnant woman.
+4 CONTRAINDICATIONS,Removed,Hypersensitivity: Prolia is contraindicated in patients with a history of systemic hypersensitivity to any component of the product.
+4 CONTRAINDICATIONS,Removed,"Reactions have included anaphylaxis, facial swelling, and urticaria [see Warnings and Precautions (5.2), Adverse Reactions (6.2)]."
+4 CONTRAINDICATIONS,Added,Patients with hypersensitivity to Prolia: Prolia is contraindicated in patients with a history of systemic hypersensitivity to any component of the product.
+4 CONTRAINDICATIONS,Added,"Reactions have included anaphylaxis, facial swelling, and urticaria [see Warnings and Precautions (5.3) and Adverse Reactions (6.2)]."
+5.1 Drug Products with Same Active Ingredient,Removed,Prolia contains the same active ingredient (denosumab) found in Xgeva.
+5.1 Drug Products with Same Active Ingredient,Removed,Patients receiving Prolia should not receive Xgeva.
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,Prolia can cause severe hypocalcemia and fatal cases have been reported.
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,Pre-existing hypocalcemia must be corrected prior to initiating therapy with Prolia.
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,"Adequately supplement all patients with calcium and vitamin D [see Dosage and Administration (2.1), Contraindications (4), and Adverse Reactions (6.1)]."
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,In patients without advanced chronic kidney disease who are predisposed to hypocalcemia and disturbances of mineral metabolism (e.g.
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,"history of hypoparathyroidism, thyroid surgery, parathyroid surgery, malabsorption syndromes, excision of small intestine, treatment with other calcium-lowering drugs), assess serum calcium and mineral levels (phosphorus and magnesium) 10 to14 days after Prolia injection."
+5.1 Severe Hypocalcemia and Mineral Metabolism Changes,Added,"In some postmarketing cases, hypocalcemia persisted for weeks or months and required frequent monitoring and intravenous and/or oral calcium replacement, with or without vitamin D."
+5.10 Suppression of Bone Turnover,Removed,"In clinical trials in women with postmenopausal osteoporosis, treatment with Prolia resulted in significant suppression of bone remodeling as evidenced by markers of bone turnover and bone histomorphometry [see Clinical Pharmacology (12.2), Clinical Studies (14.1)]."
+5.10 Suppression of Bone Turnover,Added,"In clinical trials in women with postmenopausal osteoporosis, treatment with Prolia resulted in significant suppression of bone remodeling as evidenced by markers of bone turnover and bone histomorphometry [see Clinical Pharmacology (12.2) and Clinical Studies (14.1)]."
+5.11 Hypercalcemia in Pediatric Patients with Osteogenesis Imperfecta,Removed,Some cases required hospitalization [see Pediatric Use (8.4)].
+5.11 Hypercalcemia in Pediatric Patients with Osteogenesis Imperfecta,Added,Some cases required hospitalization [see Use in Specific Populations (8.4)].
+5.2 Drug Products with Same Active Ingredient,Added,Patients receiving Prolia should not receive other denosumab products concomitantly.
+5.2 Hypersensitivity,Removed,Clinically significant hypersensitivity including anaphylaxis has been reported with Prolia.
+5.2 Hypersensitivity,Removed,"Symptoms have included hypotension, dyspnea, throat tightness, facial and upper airway edema, pruritus, and urticaria."
+5.2 Hypersensitivity,Removed,"If an anaphylactic or other clinically significant allergic reaction occurs, initiate appropriate therapy and discontinue further use of Prolia [see Contraindications (4), Adverse Reactions (6.2)]."
+5.3 Hypersensitivity,Added,Clinically significant hypersensitivity including anaphylaxis has been reported with Prolia.
+5.3 Hypersensitivity,Added,"Symptoms have included hypotension, dyspnea, throat tightness, facial and upper airway edema, pruritus, and urticaria."
+5.3 Hypersensitivity,Added,"If an anaphylactic or other clinically significant allergic reaction occurs, initiate appropriate therapy, and discontinue further use of Prolia [see Contraindications (4) and Adverse Reactions (6.2)]."
+5.3 Hypocalcemia and Mineral Metabolism,Removed,Hypocalcemia may be exacerbated by the use of Prolia.
+5.3 Hypocalcemia and Mineral Metabolism,Removed,Pre-existing hypocalcemia must be corrected prior to initiating therapy with Prolia.
+5.3 Hypocalcemia and Mineral Metabolism,Removed,In patients predisposed to hypocalcemia and disturbances of mineral metabolism (e.g.
+5.3 Hypocalcemia and Mineral Metabolism,Removed,"history of hypoparathyroidism, thyroid surgery, parathyroid surgery, malabsorption syndromes, excision of small intestine, severe renal impairment [creatinine clearance < 30 mL/min] or receiving dialysis, treatment with other calcium-lowering drugs), clinical monitoring of calcium and mineral levels (phosphorus and magnesium) is highly recommended within 14 days of Prolia injection."
+5.3 Hypocalcemia and Mineral Metabolism,Removed,"In some postmarketing cases, hypocalcemia persisted for weeks or months and required frequent monitoring and intravenous and/or oral calcium replacement, with or without vitamin D."
+5.3 Hypocalcemia and Mineral Metabolism,Removed,Hypocalcemia following Prolia administration is a significant risk in patients with severe renal impairment (creatinine clearance < 30 mL/min) or receiving dialysis.
+5.3 Hypocalcemia and Mineral Metabolism,Removed,These patients may also develop marked elevations of serum parathyroid hormone (PTH).
+5.3 Hypocalcemia and Mineral Metabolism,Removed,Concomitant use of calcimimetic drugs may worsen hypocalcemia risk and serum calcium should be closely monitored.
+5.3 Hypocalcemia and Mineral Metabolism,Removed,"Instruct all patients with severe renal impairment, including those receiving dialysis, about the symptoms of hypocalcemia and the importance of maintaining calcium levels with adequate calcium and vitamin D supplementation."
+5.3 Hypocalcemia and Mineral Metabolism,Removed,"Adequately supplement all patients with calcium and vitamin D [see Dosage and Administration (2.1), Contraindications (4), Adverse Reactions (6.1) and Patient Counseling Information (17)]."
+5.6 Multiple Vertebral Fractures (MVF) Following Discontinuation of Prolia Treatment,Removed,"In addition, bone mineral density (BMD) returns to pretreatment values within 18 months after the last injection [see Clinical Pharmacology (12.2), Clinical Studies (14.1)]."
+5.6 Multiple Vertebral Fractures (MVF) Following Discontinuation of Prolia Treatment,Added,"In addition, bone mineral density (BMD) returns to pretreatment values within 18 months after the last injection [see Clinical Pharmacology (12.2) and Clinical Studies (14.1)]."
+6 ADVERSE REACTIONS,Removed,"The following serious adverse reactions are discussed below and also elsewhere in the labeling: Hypocalcemia [see Warnings and Precautions (5.3)] Serious Infections [see Warnings and Precautions (5.7)] Dermatologic Adverse Reactions [see Warnings and Precautions (5.8)] Osteonecrosis of the Jaw [see Warnings and Precautions (5.4)] Atypical Subtrochanteric and Diaphyseal Femoral Fractures [see Warnings and Precautions (5.5)] Multiple Vertebral Fractures (MVF) Following Discontinuation of Prolia Treatment [see Warnings and Precautions (5.6)] The most common adverse reactions reported with Prolia in patients with postmenopausal osteoporosis are back pain, pain in extremity, musculoskeletal pain, hypercholesterolemia, and cystitis."
+6 ADVERSE REACTIONS,Added,"The following serious adverse reactions are discussed below and also elsewhere in the labeling: Severe Hypocalcemia and Mineral Metabolism Changes [see Warnings and Precautions (5.1)] Hypersensitivity [see Warnings and Precautions (5.3)] Osteonecrosis of the Jaw [see Warnings and Precautions (5.4)] Atypical Subtrochanteric and Diaphyseal Femoral Fractures [see Warnings and Precautions (5.5)] Multiple Vertebral Fractures (MVF) Following Discontinuation of Prolia Treatment [see Warnings and Precautions (5.6)] Serious Infections [see Warnings and Precautions (5.7)] Dermatologic Adverse Reactions [see Warnings and Precautions (5.8)] The most common adverse reactions reported with Prolia in patients with postmenopausal osteoporosis are back pain, pain in extremity, musculoskeletal pain, hypercholesterolemia, and cystitis."
+6 ADVERSE REACTIONS,Removed,"To report Adverse Reactions with Prolia®, please call Amgen Medical Information at 1-800-772-6436, email medinfo@amgen.com, or report the event at FDA MedWatch."
+6.2 Postmarketing Experience,Removed,"The following adverse reactions have been identified during post approval use of Prolia: Drug-related hypersensitivity reactions: anaphylaxis, rash, urticaria, facial swelling, and erythema Hypocalcemia: severe symptomatic hypocalcemia Musculoskeletal pain, including severe cases Parathyroid hormone (PTH): Marked elevation in serum PTH in patients with severe renal impairment (creatinine clearance < 30 mL/min) or receiving dialysis Multiple vertebral fractures following discontinuation of Prolia Cutaneous and mucosal lichenoid drug eruptions (e.g."
+6.2 Postmarketing Experience,Added,"The following adverse reactions have been identified during post approval use of Prolia: Drug-related hypersensitivity reactions: anaphylaxis, rash, urticaria, facial swelling, and erythema Hypocalcemia: severe symptomatic hypocalcemia resulting in hospitalization, life-threatening events, and fatal cases Musculoskeletal pain, including severe cases Parathyroid hormone (PTH): Marked elevation in serum PTH in patients with severe renal impairment (creatinine clearance < 30 mL/min) or receiving dialysis Multiple vertebral fractures following discontinuation of Prolia Cutaneous and mucosal lichenoid drug eruptions (e.g."
+6.2 Postmarketing Experience,Removed,"ANCA positive vasculitis, leukocytoclastic vasculitis) Drug reaction with eosinophilia and systemic symptoms (DRESS) syndrome"
+6.2 Postmarketing Experience,Added,"ANCA positive vasculitis, leukocytoclastic vasculitis) Drug reaction with eosinophilia and systemic symptoms (DRESS) syndrome Injection site reactions"
+6.3 Immunogenicity,Removed,Denosumab is a human monoclonal antibody.
+6.3 Immunogenicity,Removed,"As with all therapeutic proteins, there is potential for immunogenicity."
+6.3 Immunogenicity,Removed,"Using an electrochemiluminescent bridging immunoassay, less than 1% (55 out of 8113) of patients treated with Prolia for up to 5 years tested positive for binding antibodies (including pre-existing, transient, and developing antibodies)."
+6.3 Immunogenicity,Removed,"None of the patients tested positive for neutralizing antibodies, as was assessed using a chemiluminescent cell-based in vitro biological assay."
+6.3 Immunogenicity,Removed,"No evidence of altered pharmacokinetic profile, toxicity profile, or clinical response was associated with binding antibody development."
+6.3 Immunogenicity,Removed,The incidence of antibody formation is highly dependent on the sensitivity and specificity of the assay.
+6.3 Immunogenicity,Removed,"Additionally, the observed incidence of a positive antibody (including neutralizing antibody) test result may be influenced by several factors, including assay methodology, sample handling, timing of sample collection, concomitant medications, and underlying disease."
+6.3 Immunogenicity,Removed,"For these reasons, comparison of antibodies to denosumab with the incidence of antibodies to other products may be misleading."
+8.4 Pediatric Use,Removed,The safety and effectiveness of Prolia in pediatric patients have not been established.
+8.4 Pediatric Use,Removed,Prolia is not approved for use in pediatric patients.
+8.4 Pediatric Use,Removed,"In clinical trials, hypercalcemia has been reported in pediatric patients with osteogenesis imperfecta treated with denosumab products, including Prolia."
+8.4 Pediatric Use,Added,The safety and effectiveness of Prolia have not been established in pediatric patients.
+8.4 Pediatric Use,Added,"In one multicenter, open-label study conducted in 153 pediatric patients with osteogenesis imperfecta, aged 2 to 17 years, evaluating fracture risk reduction, efficacy was not demonstrated."
+8.4 Pediatric Use,Added,"Hypercalcemia has been reported in pediatric patients with osteogenesis imperfecta treated with denosumab products, including Prolia."
+8.4 Pediatric Use,Added,Clinical studies in pediatric patients with osteogenesis imperfecta were terminated early due to the occurrence of life-threatening events and hospitalizations due to hypercalcemia.
+8.4 Pediatric Use,Added,"Safety and effectiveness were not demonstrated for the treatment of glucocorticoid-induced osteoporosis in one multicenter, randomized, double-blind, placebo-controlled, parallel-group study conducted in 24 pediatric patients with glucocorticoid-induced osteoporosis, aged 5 to 17 years, evaluating change from baseline in lumbar spine BMD Z-score."
+8.6 Renal Impairment,Removed,"In clinical studies, patients with severe renal impairment (creatinine clearance < 30 mL/min) or receiving dialysis were at greater risk of developing hypocalcemia."
+8.6 Renal Impairment,Removed,Consider the benefit-risk profile when administering Prolia to patients with severe renal impairment or receiving dialysis.
+8.6 Renal Impairment,Removed,Clinical monitoring of calcium and mineral levels (phosphorus and magnesium) is highly recommended.
+8.6 Renal Impairment,Removed,"Adequate intake of calcium and vitamin D is important in patients with severe renal impairment or receiving dialysis [see Warnings and Precautions (5.3), Adverse Reactions (6.1) and Clinical Pharmacology (12.3)]."
+8.6 Renal Impairment,Added,"Severe hypocalcemia resulting in hospitalization, life-threatening events and fatal cases have been reported postmarketing."
+8.6 Renal Impairment,Added,"In clinical studies, patients with advanced chronic kidney disease (i.e., eGFR < 30 mL/min/1.73 m2), including dialysis-dependent patients, were at greater risk of developing hypocalcemia."
+8.6 Renal Impairment,Added,"The presence of underlying chronic kidney disease-mineral bone disorder (CKD-MBD, renal osteodystrophy) markedly increases the risk of hypocalcemia."
+8.6 Renal Impairment,Added,Concomitant use of calcimimetic drugs may also worsen hypocalcemia risk.
+8.6 Renal Impairment,Added,Consider the benefits and risks to the patient when administering Prolia to patients with advanced chronic kidney disease.
+8.6 Renal Impairment,Added,Monitor calcium and mineral levels (phosphorus and magnesium).
+8.6 Renal Impairment,Added,"Adequate intake of calcium and vitamin D is important in patients with advanced chronic kidney disease including dialysis-dependent patients [see Dosage and Administration (2.2), Warnings and Precautions (5.1), Adverse Reactions (6.1) and Clinical Pharmacology (12.3)]."
+8.7 Hepatic Impairment,Removed,No clinical studies have been conducted to evaluate the effect of hepatic impairment on the pharmacokinetics of Prolia.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,1 x 60 mg Single-Dose Prefilled Syringe NDC 55513-710-01 AMGEN® prolia® (denosumab) 60 mg/mL 60 mg/mLInjection – For Subcutaneous Use Only.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Added,1 x Single-Dose Prefilled SyringeNDC 55513-710-21 AMGEN 60mg/mL prolia® (denosumab) Injection60 mg/mL For Subcutaneous Use Only.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Added,Prolia should be administeredby a healthcare provider.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,Rx Only Refrigerate at 2° to 8°C (36° to 46°F).
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,Do not freeze.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,Avoid excessive shaking.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,Protect from direct light and heat.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Removed,"Manufactured by: Amgen Inc., Thousand Oaks, CA 91320-1799 Product of Singapore"
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Added,"Rx Only ATTENTION: Dispense the accompanying Medication Guide to each patient.For more copies see www.prolia.com or call 1-877-562-4111.Manufactured by: Amgen Inc., Thousand Oaks, CA 91320-1799U.S."
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Added,License No.
+PRINCIPAL DISPLAY PANEL - 60 mg/mL Syringe Carton,Added,1080 Product of Singapore
+WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE,Added,"Patients with advanced chronic kidney disease (eGFR < 30 mL/min/1.73 m2), including dialysis-dependent patients, are at greater risk of severe hypocalcemia following Prolia administration."
+WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE,Added,"Severe hypocalcemia resulting in hospitalization, life-threatening events and fatal cases have been reported [see Warnings and Precautions (5.1)]."
+WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE,Added,The presence of chronic kidney disease-mineral bone disorder (CKD-MBD) markedly increases the risk of hypocalcemia in these patients [see Warnings and Precautions (5.1)].
+WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE,Added,"Prior to initiating Prolia in patients with advanced chronic kidney disease, evaluate for the presence of CKD-MBD."
+WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE,Added,Treatment with Prolia in these patients should be supervised by a healthcare provider with expertise in the diagnosis and management of CKD-MBD [see Dosage and Administration (2.2) and Warnings and Precautions (5.1)].
