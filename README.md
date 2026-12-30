@@ -1,33 +1,31 @@
-# FDA-Drug-Label-Comparison
-A Python project comparing two versions of an FDA DailyMed drug label using XML parsing and automated text comparison.
-# FDA Drug Label Comparison Project
+# FDA Drug Label Comparison
 
-## Overview
-This project uses Python to compare two versions of the FDA DailyMed drug label for Prolia (denosumab). The goal was to explore how programming and automation can support regulatory documentation review.
+A Python project that compares two versions of the FDA DailyMed label for Prolia (denosumab): version 175 (June 2023) and version 186 (July 2026).
 
-## Tools Used
-- Python
-- Google Colab
-- XML parsing (ElementTree)
-- Text comparison (difflib)
-- CSV reporting
-
-## Project Process
-1. Retrieved two versions of the Prolia drug label.
-2. Parsed XML files to extract drug label sections and text.
-3. Used Python to compare the older and newer label versions.
-4. Identified textual additions and removals.
-5. Generated a detailed comparison report and CSV change log.
+## How it works
+1. Reads both SPL (XML) label files.
+2. Groups text by section, including the Highlights summary.
+3. Compares the versions sentence by sentence.
+4. Saves a report and a CSV change log.
 
 ## Results
-The program identified 150 textual differences across 32 sections.
+The program reported 155 added and 131 removed text entries across 41 sections (Highlights sections are counted separately). Changes include:
+- A new boxed warning for severe hypocalcemia
+- Time allowed at room temperature extended from 14 to 30 days
 
-These are automated text-comparison results and do not represent a clinical assessment or determination of regulatory significance.
+These are automated text comparisons, not a clinical or regulatory assessment.
 
-## Project Files
-- Python notebook: Contains the code and comparison workflow.
-- Final report: Contains the summary and detailed results.
-- CSV change log: Organizes detected additions and removals by label section.
+## Testing
+I planted three errors in copies of the newer label, and the current version caught all three. An earlier version missed changes because it skipped the Highlights summary and some subsections, so I fixed it and retested.
 
-## Purpose
-This project was independently developed to explore regulatory science automation, document comparison, and the application of programming to pharmaceutical regulatory documentation.
+## Limitations
+- Moved text appears as both removed and added.
+- Small wording or punctuation edits are flagged like major changes.
+- Images are not compared.
+- One renamed section heading is matched by hand.
+
+## How to run
+Open `label_comparison_v2.ipynb` in Google Colab, run it, and upload the two label files as `old_label.xml` and `new_label.xml`.
+
+## Tools
+Python (ElementTree, difflib, csv) and Google Colab. Built with AI assistance.
